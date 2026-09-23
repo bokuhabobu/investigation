@@ -1,0 +1,6 @@
+# Git ignore for license repository
+output/
+*.zip
+*.tmp
+.DS_Store
+Thumbs.db
